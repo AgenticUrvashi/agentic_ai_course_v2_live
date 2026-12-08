@@ -1,4 +1,4 @@
-# Ep 02 — AI Engineer Setup (Student Notes)
+ # Ep 02 — AI Engineer Setup (Student Notes)
 
 **Level:** Beginner · **Study time:** 60–75 min · **Code:** your first real LLM call
 **Goal:** Set up the *exact* professional environment AI engineers use, understand **API keys** and **Git**, handle secrets safely, and make your first LLM call — both cloud and free local.
