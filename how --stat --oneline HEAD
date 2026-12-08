@@ -1,0 +1,36 @@
+ .../ep_01_what_is_agentic_ai/README.md             |   0
+ .../code/final/demo_agent.py                       |   0
+ .../code/start/demo_agent.py                       |   0
+ .../ep_01_what_is_agentic_ai/exercies.md           |   0
+ .../ep_01_what_is_agentic_ai/requriment.txt        |   0
+ .../ep_02_environment_setup/README.md              |   2 [32m+[m[31m-[m
+ .../code/final/hello_llm.py                        |   0
+ .../code/start/hello_llm.py                        |   2 [32m+[m[31m-[m
+ .../ep_02_environment_setup/excercise.md           |   0
+ .../ep_03_structured_output_pydantic/README.md     |   0
+ .../code/structured_extractor.ipynb                | 285 [32m++++++++++++[m
+ .../code/structured_extractor.py                   |   0
+ .../ep_03_structured_output_pydantic/excerice.md   |   0
+ .../ep_04_tool_calling/README.md                   |   0
+ .../ep_04_tool_calling/code/himework_file.py       |   1 [31m-[m
+ .../ep_04_tool_calling/code/tool_calling.ipynb     | 507 [32m+++++++[m[31m--------------[m
+ .../ep_04_tool_calling/code/tool_calling.py        |   2 [32m+[m[31m-[m
+ .../ep_04_tool_calling/excerices.md                |   2 [32m+[m[31m-[m
+ .../ep_04_tool_calling/resume}/amit.txt            |   2 [32m+[m[31m-[m
+ .../ep_04_tool_calling/resume}/priya.txt           |   0
+ .../ep_04_tool_calling/resume}/ramesh.txt          |   0
+ .../ep_04_tool_calling/resume}/sneha.txt           |   0
+ .../ep_05_raw_python_agent/code/README.md          |   0
+ .../ep_05_raw_python_agent/code/homework.py        |   0
+ .../ep_05_raw_python_agent/code/raw_agent.py       |   0
+ .../ep_05_raw_python_agent/excercies.md            |   0
+ .../ep_06_framework_landgraph/README.md            |   0
+ .../code/hello_graph.ipynb                         | 179 [32m++++++++[m
+ .../ep_06_framework_landgraph/code/hello_graph.py  |   2 [32m+[m[31m-[m
+ .../ep_06_framework_landgraph/code/homework.py     |  38 [32m++[m
+ .../ep_06_framework_landgraph/excerise.md          |   0
+ .../code/samples/resume_messy.txt                  |   5 [31m-[m
+ .../code/structured_extractor.ipynb                | 434 [31m------------------[m
+ .../code/hello_graph.ipynb                         | 250 [31m----------[m
+ .../ep_06_framework_landgraph/code/homework_.py    |  63 [31m---[m
+ 35 files changed, 665 insertions(+), 1109 deletions(-)
