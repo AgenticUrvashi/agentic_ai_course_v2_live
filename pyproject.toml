@@ -13,4 +13,5 @@ dependencies = [
     "langchain-openai>=1.6.5",
     "langgraph>=1.2.11",
     "rich>=15.0.0",
+    "streamlit>=1.68.0",
 ]
